@@ -65,7 +65,7 @@ Focused on building efficient, modular web applications, workflow automation, an
 
 ## 🌐 Connect with Me
 
-<div style="display: flex; gap: 10px;">
+<div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center">
   <a href="https://linkedin.com/in/fulgan" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" height="45" alt="LinkedIn"/>
   </a>
@@ -86,17 +86,17 @@ Focused on building efficient, modular web applications, workflow automation, an
 
 ## 💻 Tech Stack
 
-<p align="center">
+<div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center">
 
 <img src="https://skillicons.dev/icons?i=js,react,astro,html,css,tailwind,nodejs,py,mysql,mongodb,git,github,vscode&perline=7" alt="Tech Stack"/>
 
-</p>
+</div>
 
 ---
 
 ## ⚙️ Infrastructure, HomeLab & Tools
 
-<div style="display: flex; gap: 10px;">
+<div style="display: flex; gap: 10px;flex-wrap: wrap; justify-content: center">
 
 <img src="https://skillicons.dev/icons?i=linux,debian,raspberrypi,docker,bash,githubactions,postman&perline=7" alt="Tools & Infrastructure"/>
 
